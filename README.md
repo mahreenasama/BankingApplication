@@ -39,7 +39,7 @@ H2 In-Memory Database
 
 ## Backend
 
-* Java
+* Java 17
 * Spring Boot
 * Spring Security
 * JWT Authentication
@@ -146,12 +146,6 @@ POST /api/v1/accounts
 GET /api/v1/accounts/{id}
 ```
 
-### Search Accounts
-
-```
-GET /api/v1/accounts?name={name}
-```
-
 ### Update Account
 
 ```
@@ -168,10 +162,10 @@ DELETE /api/v1/accounts/{id}
 
 ## Users
 
-### Get User By Account ID
+### Get Users
 
 ```
-GET /api/v1/users?accountId={id}
+GET /api/v1/users
 ```
 
 ### Get User By Username
@@ -343,11 +337,11 @@ mvn test
 # Project Structure
 
 ```
-bankingapp
- ├── controller
- ├── service
- ├── repository
- ├── entity
+bankingapp-api
+ ├── account
+ ├── balance
+ ├── transaction
+ ├── user
  ├── security
  ├── config
  ├── liquibase
@@ -375,15 +369,3 @@ bankingapp-ui
 * Improve UI with modern Angular/React
 * Add pagination and filtering
 * Add audit logs
-
----
-
-If you want, I can also help you create a **much stronger README for recruiters (like senior-level GitHub projects)** with:
-
-* architecture diagram
-* API examples with curl
-* screenshots
-* security explanation
-* testing strategy
-
-which makes the project look **10× more professional on GitHub**.
