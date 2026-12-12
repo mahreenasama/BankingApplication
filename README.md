@@ -5,11 +5,11 @@ A simple **Banking Application** that allows users to manage accounts, perform t
 The project is built with:
 
 * **Backend:** Java Spring Boot
+* **Frontend:** AngularJS (1.x) + Bootstrap
 * **Database:** H2 (in-memory)
 * **Database Migration:** Liquibase
 * **Authentication:** JWT
 * **Testing:** Integration tests using MockMvc
-* **Frontend:** AngularJS (1.x) + Bootstrap
 
 ---
 
